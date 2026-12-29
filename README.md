@@ -91,7 +91,7 @@ I build end-to-end systems — not just models. I care about clean pipelines, re
 - **Wipro TalentNext** — Java Full Stack
 - **AICTE Eduskills** — AI/ML Internship
 - **AICTE Eduskills** — Data Engineering
-
+- **Cisco  Networking Academy** — Data Analytics Essentials
 ---
 
 ## 📫 Let's Connect
