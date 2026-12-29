@@ -35,6 +35,19 @@ I build end-to-end systems — not just models. I care about clean pipelines, re
 
 ## 🚀 Projects
 
+### 🧠 [RAG Evaluation Dashboard](https://github.com/Sujeethkatta/RAG-Evaluation-Dashboard)
+
+> An interactive dashboard to evaluate, monitor, and improve Retrieval-Augmented Generation (RAG) pipelines.
+
+- Built an end-to-end RAG evaluation platform using Streamlit and Python.
+- Integrated FAISS-based document retrieval and semantic embeddings.
+- Implemented evaluation metrics: Hit Rate@K, Recall@K, Precision@K, MRR, and NDCG@K.
+- Added LLM-as-a-Judge evaluation and RAGAS-compatible integration hooks.
+- Developed SQLite experiment tracking, analytics, and downloadable reports.
+- Stack: Python · Streamlit · FAISS · NLP · SQLite · RAG · LLMs
+
+---
+
 ### 🗂 [AI Resume Ranking System](https://github.com/Sujeethkatta/AI-Resume-Ranking-System)
 > *ATS that actually works — built because most resume tools are black boxes.*
 
@@ -52,16 +65,6 @@ I build end-to-end systems — not just models. I care about clean pipelines, re
 - Reduced vocabulary size by **40%** via preprocessing
 - Response time under **200ms** with session state handling
 - **Stack:** Python · NLTK · Scikit-learn
-
----
-
-### 🎓 [Student Management System](https://github.com/Sujeethkatta/Student-Management-System)
-> *Full CRUD in Java — old school, but it teaches you how databases actually connect to code.*
-
-- Console-based app with persistent MySQL storage via JDBC
-- PreparedStatements throughout — no SQL injection risks
-- Modular class design, separation of concerns
-- **Stack:** Java · MySQL · JDBC
 
 ---
 
