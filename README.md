@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/katta-sujeeth">LinkedIn</a> •
-  <a href="https://sujeeth-katta-portfolio.vercel.app">Portfolio</a> •
+  
   <a href="mailto:sujeethkatta@gmail.com">Email</a>
 </p>
 
