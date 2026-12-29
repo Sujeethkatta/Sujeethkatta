@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/katta-sujeeth">LinkedIn</a> 
+  <a href="https://linkedin.com/in/katta-sujeeth">LinkedIn</a> .
   <a href="mailto:sujeethkatta@gmail.com">Email</a>
 </p>
 
